@@ -1,0 +1,114 @@
+/* -------------------------------------- */
+/* 12. ESTILOS TABLA CLASIFICACIÓN (LIGA) */
+/* -------------------------------------- */
+
+.clasificacion-liga {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #ddd;
+}
+
+.clasificacion-liga h2 {
+    color: #1a1a1a;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #00a0b2;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+.clasificacion-liga table {
+    max-width: 900px; 
+    width: 95%;
+    margin: 0 auto; 
+    border-collapse: collapse;
+    font-size: 0.95em;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+.clasificacion-liga th {
+    background-color: #38424b;
+    color: white;
+    padding: 10px 5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.clasificacion-liga td {
+    padding: 8px 5px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    background-color: white;
+}
+
+.clasificacion-liga .col-equipo {
+    text-align: left;
+    display: flex; 
+    align-items: center;
+    gap: 8px;
+    padding-left: 10px;
+}
+
+/* Escudo del equipo */
+.clasificacion-liga .escudo-liga {
+    height: 20px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* Números de posición */
+.clasificacion-liga td:first-child {
+    font-weight: bold;
+    background-color: #f7f9fc;
+}
+
+/* Columna de puntos (Pts) destacada */
+.clasificacion-liga td:last-child {
+    font-weight: bold;
+    background-color: #e6f7ff;
+    color: #007bff;
+}
+
+/* -------------------------------------- */
+/* Resaltado de Zonas de Clasificación    */
+/* -------------------------------------- */
+
+/* ZONA CHAMPIONS (1º - 4º) */
+.zona-champions td {
+    border-left: none; 
+}
+.zona-champions td:first-child {
+    background-color: #d8f5fa;
+    border-right: 3px solid #0066ff 
+}
+
+/* ZONA EUROPA LEAGUE (5º) */
+.zona-europa td {
+    border-left: none; 
+}
+.zona-europa td:first-child {
+    background-color: #fff3e0;
+    border-right: 3px solid #ff7b00; 
+}
+
+/* ZONA CONFERENCE LEAGUE (6º) */
+.zona-conference td {
+    border-left: none; 
+}
+.zona-conference td:first-child {
+    background-color: #f3e5f5;
+    border-right: 3px solid #07ac07; 
+}
+
+/* ZONA DESCENSO (18º - 20º) */
+.zona-descenso td {
+    border-left: none; 
+    font-weight: 500;
+}
+.zona-descenso td:first-child {
+    background-color: #f8d7da; 
+    color: #dc3545;
+    border-right: 3px solid #dc3545; 
+}

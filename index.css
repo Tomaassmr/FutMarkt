@@ -1,0 +1,243 @@
+/* ========================================= */
+/* 5. SECCIÓN DE NOTICIAS DESTACADAS         */
+/* ========================================= */
+
+/* Contenedor del Título de la Sección de Noticias */
+.noticias-destacadas {
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+
+/* Título H2: Mismo formato que Jugadores Destacados */
+.noticias-destacadas h2 {
+    color: #1a1a1a;
+    border-bottom: 3px solid var(--color-accent); 
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    margin-left: 0; 
+}
+
+/* Contenedor Flex para la Cuadrícula de Noticias */
+.noticias-principales-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* --- Estilos para la Tarjeta de Noticia con Imagen de Fondo (.noticia) --- */
+.noticia {
+    display: flex;            
+    flex-direction: column;   
+    justify-content: flex-end;
+    text-decoration: none;
+    color: white;
+    flex: 0 0 calc(48% - 20px);
+    min-width: 300px;
+    height: 500px;        
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-deep);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.noticia:hover {
+    transform: translateY(-5px);
+}
+
+/* Overlay Oscuro */
+.noticia::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45); 
+    z-index: 1;
+}
+
+/* ✅ Texto de la Noticia: Posición y Tamaño */
+.noticia h3, .noticia p {
+    position: relative; 
+    z-index: 2; 
+    padding: 30px; 
+    margin: 0; 
+    line-height: 1.3;
+}
+
+.noticia h3 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.noticia p {
+    font-size: 1.1em;
+    font-weight: 300;
+    padding-bottom: 25px;
+}
+
+
+/* --- ASIGNAR IMAGEN DE FONDO POR CLASE ESPECÍFICA --- */
+.noticia1 {
+    background-image: url('fotos/jugadores/xabi alonso 2.jpg'); 
+    background-size: cover;
+    background-position: center;
+}
+
+.noticia2 {
+    background-image: url('fotos/jugadores/españa 2.jpg');
+    background-size: cover;
+    background-position: center center;
+}
+
+/* ========================================= */
+/* 6. SECCIÓN DE JUGADORES DESTACADOS        */
+/* ========================================= */
+
+.jugadores-destacados {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px dashed #ccc;
+}
+
+.jugadores-destacados h2 {
+    color: #1a1a1a;
+    border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    margin-left: 0;
+}
+
+/* Contenedor Flex para las Tarjetas de Jugadores */
+.tarjetas-jugadores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+/* Estilo de la Tarjeta Individual del Jugador */
+.tarjeta-jugador {
+    flex: 0 0 calc(33.33% - 13.33px);
+    min-width: 250px;
+    display: block;
+    padding: 15px;
+    background-color: var(--color-light-bg);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #333;
+}
+
+.tarjeta-jugador:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor principal de la información (Foto + Detalles) */
+.info-jugador {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.foto-mini-wrapper {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.foto-mini {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Contenedor de los detalles (Escudo + Nombre) */
+.detalles-jugador {
+    position: relative;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.escudo-mini {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 25px;
+    width: 25px;
+    object-fit: contain;
+    z-index: 10;
+}
+
+.nombre-jugador {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin: 0;
+    line-height: 1.2;
+    padding-left: 30px;
+}
+
+.valor-mercado-mini {
+    font-size: 0.9em;
+    color: #6c757d;
+    font-weight: 500;
+    margin: 8px 0 0 0;
+    padding-left: 60px;
+}
+
+
+/* -------------------------------------- */
+/* 7. MEDIA QUERIES (ESTILOS PARA MÓVIL) */
+/* -------------------------------------- */
+
+@media (max-width: 768px) {
+    
+    .noticias-principales-grid {
+        gap: 20px; 
+    }
+
+    .noticia {
+        flex: 1 0 100%; 
+        min-width: unset; 
+        height: 280px; 
+    }
+
+    .noticia h3 {
+        font-size: 1.4em;
+    }
+    
+    .noticia p {
+        font-size: 0.9em; 
+        padding-bottom: 15px; 
+    }
+
+    .tarjetas-jugadores {
+        gap: 10px; 
+    }
+    
+    .tarjeta-jugador {
+        flex: 1 0 100%; 
+        padding: 10px;
+        min-width: unset;
+    }
+    
+    .tarjeta-jugador .nombre-jugador {
+        font-size: 1em; 
+    }
+    
+    .tarjeta-jugador .valor-mercado-mini {
+        font-size: 0.8em;
+    }
+}

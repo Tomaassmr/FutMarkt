@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competiciones</title>
+    <link rel="stylesheet" href="competiciones.css"> 
+    <link rel="stylesheet" href="global.css">  
+</head>
+<body>
+    <header>
+        <h1>FutMarkt</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="competiciones.html">Competiciones</a></li>
+            </ul>
+        </nav>
+        <div class="buscador-header"> 
+            <form>
+                <input type="text" placeholder="Buscar Jugador o Equipo...">
+                <button type="submit">Buscar</button>
+            </form>
+        </div>
+    </header>
+
+    <section class="clasificacion-liga">
+        <h2>Tabla de Clasificación de LaLiga 🇪🇸</h2>
+    
+    <table>
+
+        <!-- Tabla LaLiga -->
+        <thead>
+            <tr>
+                <th>#</th>
+                <th class="col-equipo">Equipo</th>
+                <th>PJ</th> <th>G</th> <th>E</th> <th>P</th> <th>GF</th> <th>GC</th> <th>DG</th> <th>Pts</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <!-- Posición 1 -->
+            <tr class="zona-champions">
+                <td>1</td>
+                <td class="col-equipo"><img src="../fotos/equipos/barca.png" alt="Escudo FCB" class="escudo-liga"> Barcelona</td>
+                <td>16</td> <td>13</td> <td>1</td> <td>2</td> <td>47</td> <td>20</td> <td>+27</td> <td>40</td>
+            </tr>
+
+            <!-- Posición 2 -->
+            <tr class="zona-champions">
+                <td>2</td>
+                <td class="col-equipo"><img src="../fotos/equipos/real madrid.png" alt="Escudo RM" class="escudo-liga"> Real Madrid</td>
+                <td>16</td> <td>11</td> <td>3</td> <td>2</td> <td>32</td> <td>15</td> <td>+17</td> <td>36</td>
+            </tr>
+
+            <!-- Posición 3 -->
+            <tr class="zona-champions">
+                <td>3</td>
+                <td class="col-equipo"><img src="../fotos/equipos/villarreal.png" alt="Escudo VIL" class="escudo-liga"> Villarreal</td>
+                <td>15</td> <td>11</td> <td>2</td> <td>2</td> <td>31</td> <td>13</td> <td>+18</td> <td>35</td>
+            </tr>
+
+            <!-- Posición 4 -->
+            <tr class="zona-champions">
+                <td>4</td>
+                <td class="col-equipo"><img src="../fotos/equipos/atletico.png" alt="Escudo ATM" class="escudo-liga"> Atlético Madrid</td>
+                <td>16</td> <td>9</td> <td>4</td> <td>3</td> <td>28</td> <td>15</td> <td>+13</td> <td>31</td>
+            </tr>
+
+            <!-- Posición 5 -->
+            <tr class="zona-europa">
+                <td>5</td>
+                <td class="col-equipo"><img src="../fotos/equipos/espanyol.png" alt="Escudo ESP" class="escudo-liga"> Espanyol</td>
+                <td>15</td> <td>8</td> <td>3</td> <td>4</td> <td>19</td> <td>16</td> <td>+3</td> <td>27</td>
+            </tr>
+
+            <!-- Posición 6 -->
+            <tr class="zona-conference" >
+                <td>6</td>
+                <td class="col-equipo"><img src="../fotos/equipos/betis.png" alt="Escudo BET" class="escudo-liga"> Real Betis</td>
+                <td>15</td> <td>6</td> <td>6</td> <td>3</td> <td>25</td> <td>19</td> <td>+6</td> <td>24</td>
+            </tr>
+
+            <!-- Posición 7 -->
+            <tr>
+                <td>7</td>
+                <td class="col-equipo"><img src="../fotos/equipos/athletic.png" alt="Escudo ATH" class="escudo-liga"> Athletic Club</td>
+                <td>16</td> <td>7</td> <td>2</td> <td>7</td> <td>15</td> <td>20</td> <td>-5</td> <td>23</td>
+            </tr>
+
+            <!-- Posición 8 -->
+            <tr>
+                <td>8</td>
+                <td class="col-equipo"><img src="../fotos/equipos/getafe.png" alt="Escudo GET" class="escudo-liga"> Getafe</td>
+                <td>15</td> <td>6</td> <td>2</td> <td>7</td> <td>13</td> <td>17</td> <td>-4</td> <td>20</td>
+            </tr>
+
+            <!-- Posición 9 -->
+            <tr>
+                <td>9</td>
+                <td class="col-equipo"><img src="../fotos/equipos/elche.png" alt="Escudo ELC" class="escudo-liga"> Elche</td>
+                <td>15</td> <td>4</td> <td>7</td> <td>4</td> <td>18</td> <td>17</td> <td>+1</td> <td>19</td>
+            </tr>
+
+            <!-- Posición 10 -->
+            <tr>
+                <td>10</td>
+                <td class="col-equipo"><img src="../fotos/equipos/celta.png" alt="Escudo CEL" class="escudo-liga"> Celta Vigo</td>
+                <td>15</td> <td>4</td> <td>7</td> <td>4</td> <td>18</td> <td>19</td> <td>-1</td> <td>19</td>
+            </tr>
+
+            <!-- Posición 11 -->
+            <tr>
+                <td>11</td>
+                <td class="col-equipo"><img src="../fotos/equipos/alaves.png" alt="Escudo ALA" class="escudo-liga"> Deportivo Alavés</td>
+                <td>15</td> <td>5</td> <td>3</td> <td>7</td> <td>13</td> <td>15</td> <td>-2</td> <td>18</td>
+            </tr>
+
+            <!-- Posición 12 -->
+            <tr>
+                <td>12</td>
+                <td class="col-equipo"><img src="../fotos/equipos/rayo.png" alt="Escudo RAY" class="escudo-liga"> Rayo Vallecano</td>
+                <td>15</td> <td>4</td> <td>5</td> <td>6</td> <td>13</td> <td>16</td> <td>-3</td> <td>17</td>
+            </tr>
+
+            <!-- Posición 13 -->
+            <tr>
+                <td>13</td>
+                <td class="col-equipo"><img src="../fotos/equipos/sevilla.png" alt="Escudo SEV" class="escudo-liga"> Sevilla</td>
+                <td>15</td> <td>5</td> <td>2</td> <td>8</td> <td>20</td> <td>24</td> <td>-4</td> <td>17</td>
+            </tr>
+
+            <!-- Posición 14 -->
+            <tr>
+                <td>14</td>
+                <td class="col-equipo"><img src="../fotos/equipos/real sociedad.png" alt="Escudo RSO" class="escudo-liga"> Real Sociedad</td>
+                <td>15</td> <td>4</td> <td>4</td> <td>7</td> <td>19</td> <td>22</td> <td>-3</td> <td>16</td>
+            </tr>
+
+            <!-- Posición 15 -->
+            <tr>
+                <td>15</td>
+                <td class="col-equipo"><img src="../fotos/equipos/valencia.png" alt="Escudo VCF" class="escudo-liga"> Valencia</td>
+                <td>15</td> <td>3</td> <td>6</td> <td>6</td> <td>14</td> <td>23</td> <td>-9</td> <td>15</td>
+            </tr>
+
+            <!-- Posición 16 -->
+            <tr>
+                <td>16</td>
+                <td class="col-equipo"><img src="../fotos/equipos/mallorca.png" alt="Escudo MAL" class="escudo-liga"> Mallorca</td>
+                <td>15</td> <td>3</td> <td>5</td> <td>7</td> <td>15</td> <td>2</td> <td>-7</td> <td>14</td>
+            </tr>
+
+            <!-- Posición 17 -->
+            <tr>
+                <td>17</td>
+                <td class="col-equipo"><img src="../fotos/equipos/osasuna.png" alt="Escudo OSA" class="escudo-liga"> Osasuna</td>
+                <td>15</td> <td>3</td> <td>3</td> <td>8</td> <td>12</td> <td>18</td> <td>-6</td> <td>12</td>
+            </tr>
+
+            <!-- Posición 18 -->
+            <tr class="zona-descenso">
+                <td>18</td>
+                <td class="col-equipo"><img src="../fotos/equipos/girona.png" alt="Escudo GIR" class="escudo-liga"> Girona</td>
+                <td>15</td> <td>2</td> <td>6</td> <td>7</td> <td>13</td> <td>29</td> <td>-16</td> <td>12</td>
+            </tr>
+
+            <!-- Posición 19 -->
+            <tr class="zona-descenso" >
+                <td>19</td>
+                <td class="col-equipo"><img src="../fotos/equipos/oviedo.png" alt="Escudo OVI" class="escudo-liga"> Real Oviedo</td>
+                <td>15</td> <td>2</td> <td>4</td> <td>9</td> <td>7</td> <td>22</td> <td>-15</td> <td>10</td>
+            </tr>
+
+            <!-- Posición 20 -->
+            <tr class="zona-descenso">
+                <td>20</td>
+                <td class="col-equipo"><img src="../fotos/equipos/levante.png" alt="Escudo LEV" class="escudo-liga"> Levante</td>
+                <td>15</td> <td>2</td> <td>3</td> <td>9</td> <td>16</td> <td>26</td> <td>-10</td> <td>9</td>
+            </tr>
+
+        </tbody>
+    </table>
+    </section>
+</body>
+</html>
